@@ -433,11 +433,7 @@ public class ChanceManPlugin extends Plugin
     public boolean isNormalWorld()
     {
         EnumSet<WorldType> worldTypes = client.getWorldType();
-        return !(worldTypes.contains(WorldType.DEADMAN)
-                || worldTypes.contains(WorldType.BETA_WORLD)
-                || worldTypes.contains(WorldType.PVP_ARENA)
-                || worldTypes.contains(WorldType.QUEST_SPEEDRUNNING)
-                || worldTypes.contains(WorldType.TOURNAMENT_WORLD));
+        return worldTypes.contains(WorldType.SEASONAL);
     }
 
     private void refreshDropsViewerIfOpen()
