@@ -433,7 +433,7 @@ public class ChanceManPlugin extends Plugin
     public boolean isNormalWorld()
     {
         EnumSet<WorldType> worldTypes = client.getWorldType();
-        return worldTypes.contains(WorldType.SEASONAL);
+        return worldTypes.contains(WorldType.TOURNAMENT_WORLD);
     }
 
     private void refreshDropsViewerIfOpen()
