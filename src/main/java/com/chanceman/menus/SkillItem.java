@@ -108,7 +108,12 @@ public enum SkillItem
 	// Untradeables that conflict
 	OAK_BLACKJACK(4599, SkillOp.LURE, false),
 	RED_VINE_WORMS(25, SkillOp.BAIT, false),
-	BOBS_NET(6209, SkillOp.NET, false);
+	BOBS_NET(6209, SkillOp.NET, false),
+	ECHO_AXE(25110, SkillOp.CHOP_DOWN, false),
+	ECHO_PICKAXE(25112, SkillOp.MINE, false),
+
+	// TODO: echo harpoon should enable multiple actions (net, cage, bait, and lure)
+	ECHO_HARPOON(25114, SkillOp.NET, false);
 
 	private final int id;
 	private final SkillOp option;
